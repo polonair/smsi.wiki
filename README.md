@@ -1,4 +1,4 @@
 Smsi Bundle Documentation
 =========================
 
-Initial state
+for 0.1.0
