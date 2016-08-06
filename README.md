@@ -1,4 +1,4 @@
 Smsi Bundle Documentation
 =========================
 
-for 0.1.0
+for 0.1.1
